@@ -1,7 +1,7 @@
 We've started using Github Packages (GP) to publish our own modules as private NPM packages. Some of the exiting packages will also be moved to GP. This wiki is intended to help you with publishing packages and installation.
 
 
-### Basics
+#### Basics
 
 Any repo in our org can be published as a module on NPM. The visibility of the module, public or private, will depend on the visibility of the repo. i.e: if the repo is private, the module will also be private by default and only accessible to users with org's (stacktools) access.
 
@@ -21,5 +21,16 @@ npm login --registry=https://npm.pkg.github.com
 
 Here the USERNAME and the PUBLIC-EMAIL-ADDRESS are the ones used in Edgylabs' GitHub account. For Password, generate a personal token [from here](https://github.com/settings/tokens) with at least `write:packages` scope. **DO NOT** use your Github's password here.
 
+
+#### Installation
+
+To be able to install these packages, you'll need to have a `.npmrc` file in the root of your project with the following content (along with anything else you may need in it):
+
+```
+registry=https://npm.pkg.github.com/stacktools
+```
+
+
+#### Publishinng
 
 WIP
