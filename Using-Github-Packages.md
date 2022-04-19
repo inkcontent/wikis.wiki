@@ -19,7 +19,7 @@ npm login --registry=https://npm.pkg.github.com
 > Email: PUBLIC-EMAIL-ADDRESS
 ```
 
-Here the USERNAME and the PUBLIC-EMAIL-ADDRESS are the ones used in Edgylabs' GitHub account. For Password, generate a personal token [from here](https://github.com/settings/tokens) with at least `write:packages` scope. **DO NOT** use your Github's password here.
+Here the USERNAME and the PUBLIC-EMAIL-ADDRESS are the ones used in INK's GitHub account. For Password, generate a personal token [from here](https://github.com/settings/tokens) with at least `write:packages` scope. **DO NOT** use your Github's password here.
 
 
 #### Installation
@@ -27,10 +27,11 @@ Here the USERNAME and the PUBLIC-EMAIL-ADDRESS are the ones used in Edgylabs' Gi
 To be able to install these packages, you'll need to have a `.npmrc` file in the root of your project with the following content (along with anything else you may need in it):
 
 ```
-registry=https://npm.pkg.github.com/stacktools
+@stacktools:registry=https://npm.pkg.github.com
+@inkcontent:registry=https://npm.pkg.github.com
 ```
 
 
-#### Publishinng
+#### Publishing
 
 WIP
